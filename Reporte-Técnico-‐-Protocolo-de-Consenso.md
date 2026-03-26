@@ -51,12 +51,17 @@ Este sistema hace que la red sea flexible y descentralizada.
 El simulador **Quorum Explorer** permite analizar cómo se conectan los nodos dentro de la red Stellar y cómo se forman los quórums.
 
 Mediante esta herramienta se pueden observar:
+<img width="1739" height="875" alt="image" src="https://github.com/user-attachments/assets/a101b47f-695f-4e14-ae75-603deadf584f" />
+
 
 - Las conexiones entre nodos
 - Los grupos de confianza
 - La forma en que se alcanza el consenso
 
 Esto ayuda a entender mejor cómo la red mantiene su seguridad y estabilidad.
+<img width="1730" height="858" alt="image" src="https://github.com/user-attachments/assets/dfada232-d426-400c-8926-42840c4b2136" />
+
+
 
 ---
 
